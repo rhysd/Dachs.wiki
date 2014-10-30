@@ -25,14 +25,6 @@ $ samples/fib2
 89 $
 ```
 
-# Fib2
-
-```
-$ dachs samples/fib2.dcs
-$ samples/fib2
-89 $
-```
-
 # Fizzbuzz2
 
 ```
