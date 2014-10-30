@@ -38,7 +38,7 @@ $ helloworld
 Hello Dachs!
 ```
 
-Haaaahaaa! It is not Hello World. Hello Dachs. It's crazy LOL.
+Haaaahaaa! It is not Hello World. Hello Dachs. It's crazy LOL. Oh, sorry, sorry. It's cool.
 
 ## 3. Variable
 
