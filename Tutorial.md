@@ -17,7 +17,7 @@ $ make install
 
 # 2. Hello World
 
-You write helloworld.dcs follow code:
+You write helloworld.dcs following code:
 
 ```
 func main
@@ -38,12 +38,15 @@ $ helloworld
 Hello Dachs!
 ```
 
-Haaaahaaa! It is not Hello World. Hello Dachs. It's crazy LOL. Oh, sorry, sorry. It's cool.
+Haaaahaaa! It is not Hello World. Hello Dachs. It's crazy LOL. Oh, sorry, sorry, Hige Sorry. It's cool.
+
+Dachs program start from main function. Function enter `func` keyword and exit `end` keyword.
+Dachs program like Ruby program, but function keyword is not `def`. This is check point.
 
 ## 3. Variable
 
-let's use Dachs variable.
-Dachs languages variable initialize like follow code:
+Let's use Dachs variable.
+Dachs languages variable initialize like following code:
 
     var p := 0
 
@@ -53,9 +56,11 @@ Ok. We make variable now. next, We write to stdio using print function.
 
     print(p + "\n")
 
-Wao! Looking there! Dachs Compiler is very powerful. a p type is int. But we can added int and string.
+Wao! Looking there! Dachs Compiler is very powerful. A type of p is int. But we can added int and string.
 
 ## 4. Function
 
 
 ## 5. 
+
+writed by hsk.
