@@ -9,6 +9,22 @@ $ make
 $ make install
 ```
 
+# Hello World
+
+samples/helloworld.dcs
+
+```
+func main
+    print("Hello, Dachs!\n")
+end
+```
+
+```
+$ dachs samples/helloworld.dcs
+$ samples/helloworld
+Hello, Dachs!
+```
+
 # Fib
 
 ```
