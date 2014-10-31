@@ -1,17 +1,30 @@
-Welcome to the Dachs wiki!
+__Caution!!__
 
-# Install
+Dachs is heavily under development.
+Now I'm implementing the basic functions and the specification may change without any notifications.
+
+# Requirements
+
+- LLVM (3.4 or later)
+- Clang (3.4 or later)
+- cmake (2.8.8 or later)
+- Boost C++ Library (1.55 or later)
+
+# Installation
 
 ```
 $ git clone https://github.com/rhysd/Dachs.git
 $ cd Dachs
-$ make
-$ make install
+$ mkdir build && cd build
+$ cmake ..
+$ make install -j
 ```
+
+In addition to the pre-defined cmake's variables, `DACHS_CXX_COMPILER` and `DACHS_LLVM_CONFIG` are available.  `DACHS_CXX_COMPILER` is a path to compiler, `DACHS_LLVM_CONFIG` is a path to `llvm-config` command.  When they are omitted, cmake attempts to assume them.
 
 # Hello World
 
-samples/helloworld.dcs
+- `Dachs/samples/helloworld.dcs`
 
 ```
 func main
@@ -19,49 +32,8 @@ func main
 end
 ```
 
-```
-$ dachs samples/helloworld.dcs
-$ samples/helloworld
-Hello, Dachs!
-```
+`main` is an entry point for the program.
 
-# Fib
+You can see more samples in [Dachs/samples/](https://github.com/rhysd/Dachs/tree/master/samples).
 
-```
-$ dachs samples/fib.dcs
-$ samples/fib
-89 $
-```
 
-# Fib2
-
-```
-$ dachs samples/fib2.dcs
-$ samples/fib2
-89 $
-```
-
-# Fizzbuzz2
-
-```
-$ dachs samples/fizzbuzz2.dcs
-1
-2
-fizz
-4
-buzz
-fizz
-7
-:
-13
-14
-fizzbuzz
-:
-:
-fizzbuzz
-91
-92
-:
-98
-fizz
-```
