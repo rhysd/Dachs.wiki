@@ -1,0 +1,5 @@
+- Object construction
+  - Class is a constant. Built-in `new` function take class as first argument and constructs the instance of it.
+  - e.g. `new(Point, 1, 2)` or using UFCS `Point.new(1, 2)`
+- All except for substitution are expression
+  - `if` without `else` returns `()` (or `T?`)
