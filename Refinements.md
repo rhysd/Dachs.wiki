@@ -310,5 +310,5 @@ F.double(42)
 
 ## Types
 
-- Ad hoc analysis variant
+- [Ad hoc polymorphism](https://en.wikipedia.org/wiki/Ad_hoc_polymorphism)
 
