@@ -308,3 +308,7 @@ import foo as F
 F.double(42)
 ```
 
+## Types
+
+- Ad hoc analysis variant
+
