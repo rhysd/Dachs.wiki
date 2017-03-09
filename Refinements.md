@@ -312,3 +312,61 @@ F.double(42)
 
 - [Ad hoc polymorphism](https://en.wikipedia.org/wiki/Ad_hoc_polymorphism)
 
+## Apply Operator
+
+### Problem
+
+Instead of UFCS, I'm considering apply operator because UFCS does not work well with modules because
+
+```
+import std
+
+# How to use `std.to_float` or `std.to_int`in below UFCS?
+42.to_float()
+3.14.to_int()
+
+# same as
+std.to_float(42)
+std.to_int(3.14)
+```
+
+```
+# One idea: partial import
+import std.{to_int, to_float}
+
+# Well defined
+42.to_float()
+3.14.to_int()
+```
+
+With above partial import, we need to specify imported names twice.
+
+### Apply Operator `$`
+
+Try to consider apply operator `$`. `$` is a binary operator where left hand side takes one expression or one tuple and right hand side takes a funciton.
+
+```
+import std
+
+42 $ std.to_int
+# Same as
+std.to_int(42)
+
+# Use with tuple
+(3.0, 2.0) $ std.power # => 9.0
+# Same as
+std.power(3.0, 2.0)
+
+# Chain
+
+(3.0, 2.0) $ std.power $ std.sqrt $ std.to_int $ std.print_int
+
+# Initialization?
+42 $ std.to_int =: i
+```
+
+We can avoid `()` on single argument. (`f(a)` v.s. `a.f()` v.s. `a $ f`)
+
+### Considering Points
+
+- How this works with `do ... end` block?
